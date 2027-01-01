@@ -1,0 +1,9 @@
+data/
+output/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.avi
+*.mp4
+*.mat
+*.npz
